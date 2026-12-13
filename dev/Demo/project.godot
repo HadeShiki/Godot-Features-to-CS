@@ -1,0 +1,21 @@
+; Engine configuration file.
+; It is best edited using the Godot editor.
+;
+; This demo targets Godot 4.2 or newer. Open the folder in Godot and press F5.
+
+config_version=5
+
+[application]
+
+config/name="GdFeaturesToCs Demo"
+run/main_scene="res://Main.tscn"
+config/features=PackedStringArray("4.2", "C#", "Forward Plus")
+
+[display]
+
+window/size/viewport_width=960
+window/size/viewport_height=640
+
+[dotnet]
+
+project/assembly_name="GdFeaturesDemo"

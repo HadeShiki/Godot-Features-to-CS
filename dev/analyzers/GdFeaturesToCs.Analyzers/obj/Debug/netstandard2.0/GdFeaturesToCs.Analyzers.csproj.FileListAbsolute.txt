@@ -1,0 +1,10 @@
+C:\Users\Lunar\Documents\GodotGame\free\dev\analyzers\GdFeaturesToCs.Analyzers\bin\Debug\netstandard2.0\GdFeaturesToCs.Analyzers.deps.json
+C:\Users\Lunar\Documents\GodotGame\free\dev\analyzers\GdFeaturesToCs.Analyzers\bin\Debug\netstandard2.0\GdFeaturesToCs.Analyzers.dll
+C:\Users\Lunar\Documents\GodotGame\free\dev\analyzers\GdFeaturesToCs.Analyzers\bin\Debug\netstandard2.0\GdFeaturesToCs.Analyzers.pdb
+C:\Users\Lunar\Documents\GodotGame\free\dev\analyzers\GdFeaturesToCs.Analyzers\obj\Debug\netstandard2.0\GdFeaturesToCs.Analyzers.csproj.AssemblyReference.cache
+C:\Users\Lunar\Documents\GodotGame\free\dev\analyzers\GdFeaturesToCs.Analyzers\obj\Debug\netstandard2.0\GdFeaturesToCs.Analyzers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lunar\Documents\GodotGame\free\dev\analyzers\GdFeaturesToCs.Analyzers\obj\Debug\netstandard2.0\GdFeaturesToCs.Analyzers.AssemblyInfoInputs.cache
+C:\Users\Lunar\Documents\GodotGame\free\dev\analyzers\GdFeaturesToCs.Analyzers\obj\Debug\netstandard2.0\GdFeaturesToCs.Analyzers.AssemblyInfo.cs
+C:\Users\Lunar\Documents\GodotGame\free\dev\analyzers\GdFeaturesToCs.Analyzers\obj\Debug\netstandard2.0\GdFeaturesToCs.Analyzers.csproj.CoreCompileInputs.cache
+C:\Users\Lunar\Documents\GodotGame\free\dev\analyzers\GdFeaturesToCs.Analyzers\obj\Debug\netstandard2.0\GdFeaturesToCs.Analyzers.dll
+C:\Users\Lunar\Documents\GodotGame\free\dev\analyzers\GdFeaturesToCs.Analyzers\obj\Debug\netstandard2.0\GdFeaturesToCs.Analyzers.pdb

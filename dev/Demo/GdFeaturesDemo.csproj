@@ -1,0 +1,21 @@
+<Project Sdk="Godot.NET.Sdk/4.8.0">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <Nullable>enable</Nullable>
+    <RootNamespace>GdFeaturesDemo</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="../../addons/gd_features_to_cs/Core/**/*.cs" LinkBase="GdFeaturesToCs/Core" />
+    <Compile Include="../../addons/gd_features_to_cs/Features/**/*.cs" LinkBase="GdFeaturesToCs/Features" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../analyzers/GdFeaturesToCs.Analyzers/GdFeaturesToCs.Analyzers.csproj"
+                      OutputItemType="Analyzer"
+                      ReferenceOutputAssembly="false" />
+  </ItemGroup>
+
+</Project>
