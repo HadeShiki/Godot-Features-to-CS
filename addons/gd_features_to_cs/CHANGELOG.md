@@ -3,6 +3,15 @@
 All notable changes to this project are documented in this file.
 This project follows [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- Roslyn analyzer with seven build-time rules: `[OnReady]` on a static, readonly, `init`-only, or value-type member, an invalid node path, and `[ExportRange]` without `[Export]` or with `min` greater than `max`.
+- Analyzer tests for every rule, and a probe that shows the warnings in a real Godot project build.
+- `Docs/analyzers.md`, which lists the rules and explains how to enable the analyzer in another project.
+- CI workflow with build, unit tests, headless Godot tests, analyzer tests, and a release zip of `addons/gd_features_to_cs/`.
+
 ## [1.0.0] - 2026-12-13
 
 ### Added

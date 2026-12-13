@@ -33,6 +33,9 @@ jobs:
       - name: Run unit tests
         run: dotnet test dev/tests/GdFeaturesToCs.Tests.csproj --configuration Release
 
+      - name: Run analyzer tests
+        run: dotnet test dev/analyzers/GdFeaturesToCs.Analyzers.Tests/GdFeaturesToCs.Analyzers.Tests.csproj --configuration Release
+
       - name: Set up Godot with .NET
         uses: chickensoft-games/setup-godot@v2
         with:
