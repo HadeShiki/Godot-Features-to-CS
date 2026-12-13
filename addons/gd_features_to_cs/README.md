@@ -40,6 +40,7 @@ Full guides and examples live in [Docs/](Docs/README.md):
 - [Getting started](Docs/getting-started.md)
 - [Attributes](Docs/attributes.md)
 - [Cheatsheet](Docs/cheatsheet.md)
+- [Build-time checks](Docs/analyzers.md)
 - [Architecture](Docs/architecture.md)
 - [Extending](Docs/extending.md)
 - [Troubleshooting](Docs/troubleshooting.md)
@@ -294,6 +295,24 @@ Errors go to the Godot log and start with `[GdFeaturesToCs] [FeatureName]`:
 
 The demo `.csproj` links `../../addons/gd_features_to_cs/Core` and `../../addons/gd_features_to_cs/Features`, so the demo needs no copy of the addon.
 
+## Build-time checks
+
+A Roslyn analyzer reports the same mistakes during the build: `[OnReady]` on a static, readonly, `init`-only, or value-type member, an invalid node path, and `[ExportRange]` without `[Export]` or with `min` greater than `max`.
+
+The analyzer is optional and is not part of `addons/gd_features_to_cs/`, because the addon must build with no extra dependency. Its source is in `dev/analyzers/`. `free.csproj` and the demo already use it.
+
+```bash
+dotnet build dev/analyzers/GdFeaturesToCs.Analyzers/GdFeaturesToCs.Analyzers.csproj -c Release
+```
+
+```xml
+<ItemGroup>
+  <Analyzer Include="path/to/GdFeaturesToCs.Analyzers.dll" />
+</ItemGroup>
+```
+
+See [Docs/analyzers.md](Docs/analyzers.md) for the seven rules, their ids, and how to turn them into errors.
+
 ## Tests
 
 Unit tests run without an engine:
@@ -325,6 +344,12 @@ Set `GODOT` when the engine is not in `PATH`:
 
 ```bash
 GODOT=/path/to/godot ./run-godot-tests.sh
+```
+
+The analyzer has its own tests:
+
+```bash
+dotnet test dev/analyzers/GdFeaturesToCs.Analyzers.Tests/GdFeaturesToCs.Analyzers.Tests.csproj
 ```
 
 ## Compatibility
